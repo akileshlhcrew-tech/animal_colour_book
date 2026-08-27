@@ -1,0 +1,6 @@
+{
+  "name": "My First Animal Colouring Book",
+  "description": "A complete 36-page professional commercial printable kids animal colouring book featuring 30 cute animals for ages 3–6, interactive digital coloring, and high-resolution print & PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
